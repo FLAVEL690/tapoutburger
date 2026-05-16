@@ -1,0 +1,8 @@
+{
+  "name": "Tapout Burger",
+  "description": "Site vitrine pour Tapout Burger, la référence des burgers gourmands et street food de qualité à Yaoundé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
